@@ -168,22 +168,22 @@ const Header: React.FC = () => {
             <LanguageSwitcher />
             <button
               onClick={() => setIsMenuOpen(!isMenuOpen)}
-              className={`relative p-3 rounded-xl transition-all duration-300 ${
+              className={`relative p-3 rounded-xl transition-all duration-300 bg-gray-100 hover:bg-gray-200 border border-gray-300 shadow-md ${
                 isScrolled 
-                  ? 'text-gray-700 hover:text-amber-600 hover:bg-amber-50' 
-                  : 'text-white hover:bg-white/10'
+                  ? 'text-gray-800 hover:text-amber-600 hover:bg-amber-50' 
+                  : 'text-gray-800 hover:text-amber-600 hover:bg-amber-50'
               }`}
               aria-label="Toggle menu"
             >
               <div className="w-6 h-6 flex flex-col justify-center items-center">
-                <span className={`block w-6 h-0.5 bg-current transition-all duration-300 ${
-                  isMenuOpen ? 'rotate-45 translate-y-1.5' : '-translate-y-1.5'
+                <span className={`block h-0.5 bg-current transition-all duration-300 ${
+                  isMenuOpen ? 'rotate-45 translate-y-0 w-3' : '-translate-y-1 w-4'
                 }`}></span>
                 <span className={`block w-6 h-0.5 bg-current transition-all duration-300 ${
                   isMenuOpen ? 'opacity-0' : 'opacity-100'
                 }`}></span>
-                <span className={`block w-6 h-0.5 bg-current transition-all duration-300 ${
-                  isMenuOpen ? '-rotate-45 -translate-y-1.5' : 'translate-y-1.5'
+                <span className={`block h-0.5 bg-current transition-all duration-300 ${
+                  isMenuOpen ? '-rotate-45 translate-y-0 w-3' : 'translate-y-1 w-4'
                 }`}></span>
               </div>
             </button>
