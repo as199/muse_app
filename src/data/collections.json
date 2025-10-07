@@ -1,0 +1,77 @@
+[
+  {
+    "id": "1",
+    "titre": {
+      "fr": "Masques et Sculptures",
+      "en": "Masks and Sculptures",
+      "wo": "Maska ak Sculpture"
+    },
+    "description": {
+      "fr": "Collection exceptionnelle de masques et sculptures traditionnels d'Afrique de l'Ouest, représentant différentes cultures et époques.",
+      "en": "Exceptional collection of traditional masks and sculptures from West Africa, representing different cultures and eras.",
+      "wo": "Collection bu mag ci maska ak sculpture yu cosaan ci Afrig bu Sow, di wone ay dundu ak ay jamono yu fara-fara."
+    },
+    "image": "/images/collection-masques.jpg",
+    "oeuvres": ["1", "2", "5", "6", "10"]
+  },
+  {
+    "id": "2",
+    "titre": {
+      "fr": "Textiles et Parures",
+      "en": "Textiles and Jewelry",
+      "wo": "Textile ak Bijoux"
+    },
+    "description": {
+      "fr": "Magnifique collection de textiles traditionnels et bijoux précieux, témoignant de l'artisanat raffiné des civilisations africaines.",
+      "en": "Magnificent collection of traditional textiles and precious jewelry, testifying to the refined craftsmanship of African civilizations.",
+      "wo": "Collection bu rafet ci textile yu cosaan ak bijoux yu mag, di seede ci jëfandikukat bu rafet ci dundu Afrig."
+    },
+    "image": "/images/collection-textiles.jpg",
+    "oeuvres": ["3", "7", "8"]
+  },
+  {
+    "id": "3",
+    "titre": {
+      "fr": "Céramiques Antiques",
+      "en": "Ancient Ceramics",
+      "wo": "Céramique yu Yàgg"
+    },
+    "description": {
+      "fr": "Collection de céramiques anciennes remontant à l'Antiquité, incluant des pièces Nok et égyptiennes d'une grande valeur historique.",
+      "en": "Collection of ancient ceramics dating back to Antiquity, including Nok and Egyptian pieces of great historical value.",
+      "wo": "Collection ci céramique yu yàgg yu jóge ci jamono yu yàgg, ci ay pièce Nok ak Égyptien yu am na ko ci xamal bu mag."
+    },
+    "image": "/images/collection-ceramiques.jpg",
+    "oeuvres": ["4", "9"]
+  },
+  {
+    "id": "4",
+    "titre": {
+      "fr": "Art Royal",
+      "en": "Royal Art",
+      "wo": "Jëf Ngor"
+    },
+    "description": {
+      "fr": "Prestigieuse collection d'objets royaux et cérémoniels, symbolisant le pouvoir et la richesse des royaumes africains.",
+      "en": "Prestigious collection of royal and ceremonial objects, symbolizing the power and wealth of African kingdoms.",
+      "wo": "Collection bu mag ci ay jëf ngor ak xew-xew, di wone doole ak alal ci ngor yi ci Afrig."
+    },
+    "image": "/images/collection-royal.jpg",
+    "oeuvres": ["2", "7"]
+  },
+  {
+    "id": "5",
+    "titre": {
+      "fr": "Art Contemporain",
+      "en": "Contemporary Art",
+      "wo": "Jëf Tey"
+    },
+    "description": {
+      "fr": "Sélection d'œuvres contemporaines d'artistes africains, montrant la vitalité et la créativité de l'art africain moderne.",
+      "en": "Selection of contemporary works by African artists, showing the vitality and creativity of modern African art.",
+      "wo": "Tànni ci jëf yu tey ci ay artist Afrig, di wone doole ak jëfandikukat ci jëf Afrig bu tey."
+    },
+    "image": "/images/collection-contemporain.jpg",
+    "oeuvres": ["6", "8"]
+  }
+]

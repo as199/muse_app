@@ -1,0 +1,47 @@
+
+<svg width="2048" height="1024" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="skyGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#87CEEB;stop-opacity:1" />
+      <stop offset="30%" style="stop-color:#B0E0E6;stop-opacity:1" />
+      <stop offset="70%" style="stop-color:#F5DEB3;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8B4513;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="floorGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#8B4513;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#654321;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Ciel et environnement -->
+  <rect width="100%" height="100%" fill="url(#skyGradient)"/>
+  
+  <!-- Sol du musée -->
+  <rect x="0" y="716.8" width="2048" height="307.2" fill="url(#floorGradient)"/>
+  
+  <!-- Murs du musée -->
+  <rect x="0" y="204.8" width="2048" height="512" fill="#D2B48C" opacity="0.8"/>
+  
+  <!-- Colonnes architecturales -->
+  <g stroke="#8B4513" stroke-width="3" fill="none">
+    <line x1="227.55555555555554" y1="204.8" x2="227.55555555555554" y2="716.8"/><line x1="455.1111111111111" y1="204.8" x2="455.1111111111111" y2="716.8"/><line x1="682.6666666666666" y1="204.8" x2="682.6666666666666" y2="716.8"/><line x1="910.2222222222222" y1="204.8" x2="910.2222222222222" y2="716.8"/><line x1="1137.7777777777778" y1="204.8" x2="1137.7777777777778" y2="716.8"/><line x1="1365.3333333333333" y1="204.8" x2="1365.3333333333333" y2="716.8"/><line x1="1592.888888888889" y1="204.8" x2="1592.888888888889" y2="716.8"/><line x1="1820.4444444444443" y1="204.8" x2="1820.4444444444443" y2="716.8"/>
+  </g>
+  
+  <!-- Éclairage du musée -->
+  <g fill="#FFD700" opacity="0.6">
+    <circle cx="438.85714285714283" cy="153.6" r="20"/><circle cx="731.4285714285714" cy="153.6" r="20"/><circle cx="1024" cy="153.6" r="20"/><circle cx="1316.5714285714287" cy="153.6" r="20"/><circle cx="1609.142857142857" cy="153.6" r="20"/><circle cx="1901.7142857142858" cy="153.6" r="20"/>
+  </g>
+  
+  <!-- Fenêtres -->
+  <g fill="#87CEEB" opacity="0.7">
+    <rect x="379.6" y="102.4" width="60" height="80"/><rect x="789.2" y="102.4" width="60" height="80"/><rect x="1198.8" y="102.4" width="60" height="80"/><rect x="1608.4" y="102.4" width="60" height="80"/>
+  </g>
+  
+  <!-- Texte de placeholder -->
+  <text x="1024" y="512" text-anchor="middle" font-family="Arial, sans-serif" font-size="48" fill="#8B4513" opacity="0.3">
+    Musée des Civilisations Noires
+  </text>
+  <text x="1024" y="572" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#8B4513" opacity="0.5">
+    Visite Virtuelle 360°
+  </text>
+</svg>

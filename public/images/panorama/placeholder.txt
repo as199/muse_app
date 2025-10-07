@@ -1,0 +1,19 @@
+# Image panoramique 360° pour la visite virtuelle
+
+Ce dossier contiendra les images panoramiques 360° pour la visite virtuelle du musée.
+
+Format recommandé :
+- Résolution : 2048x1024 pixels minimum
+- Format : JPG ou PNG
+- Projection : Équirectangulaire (360°)
+
+Pour créer une image panoramique :
+1. Prendre une photo 360° avec un appareil spécialisé
+2. Utiliser un logiciel de stitching (PTGui, Autopano, etc.)
+3. Exporter en format équirectangulaire
+4. Nommer le fichier : room1_360.jpg, room2_360.jpg, etc.
+
+Exemple d'utilisation dans le code :
+```javascript
+const texture = new THREE.TextureLoader().load("/images/panorama/room1_360.jpg");
+```

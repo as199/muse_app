@@ -1,0 +1,30 @@
+# Images de démonstration
+
+Ce dossier contient les images des œuvres d'art du musée.
+
+Pour une vraie application, remplacez ces fichiers par de vraies photos d'œuvres :
+
+## Images des œuvres (oeuvres.json)
+- masque-dan.jpg
+- statue-ashanti.jpg
+- tissu-kente.jpg
+- poterie-nok.jpg
+- masque-gelede.jpg
+- sculpture-dogon.jpg
+- bijoux-akan.jpg
+- tapis-berbere.jpg
+- vase-egyptien.jpg
+- masque-fang.jpg
+
+## Images des collections (collections.json)
+- collection-masques.jpg
+- collection-textiles.jpg
+- collection-ceramiques.jpg
+- collection-royal.jpg
+- collection-contemporain.jpg
+
+## Recommandations
+- Format : JPG ou WebP
+- Résolution : minimum 800x600px
+- Taille : maximum 2MB par image
+- Optimisation : utilisez des outils comme ImageOptim ou TinyPNG

@@ -1,0 +1,6 @@
+<svg width="400" height="300" xmlns="http://www.w3.org/2000/svg">
+    <rect width="400" height="300" fill="#8B4513"/>
+    <text x="200" y="140" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="18" font-weight="bold">Collection</text>
+    <text x="200" y="160" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="16" font-weight="bold">Masques</text>
+    <text x="200" y="180" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="12">Image de démonstration</text>
+  </svg>

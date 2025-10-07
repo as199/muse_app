@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Générateur d'image panoramique Musée</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            background: #f0f0f0;
+            font-family: Arial, sans-serif;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        canvas {
+            border: 2px solid #333;
+            border-radius: 8px;
+            display: block;
+            margin: 20px auto;
+        }
+        .controls {
+            text-align: center;
+            margin: 20px 0;
+        }
+        button {
+            background: #4CAF50;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            margin: 0 10px;
+        }
+        button:hover {
+            background: #45a049;
+        }
+        .info {
+            background: #e7f3ff;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎨 Générateur d'image panoramique 360° - Musée</h1>
+        
+        <div class="info">
+            <h3>📋 Instructions :</h3>
+            <ol>
+                <li>Cliquez sur "Générer l'image panoramique"</li>
+                <li>Cliquez sur "Télécharger l'image" pour sauvegarder</li>
+                <li>L'image sera au format 2048x1024 pixels (360° équirectangulaire)</li>
+            </ol>
+        </div>
+
+        <div class="controls">
+            <button onclick="generatePanorama()">🎨 Générer l'image panoramique</button>
+            <button onclick="downloadImage()">💾 Télécharger l'image</button>
+        </div>
+
+        <canvas id="panoramaCanvas" width="2048" height="1024"></canvas>
+
+        <div class="info">
+            <h3>🏛️ Description de l'environnement généré :</h3>
+            <ul>
+                <li><strong>Ciel :</strong> Dégradé bleu clair vers beige</li>
+                <li><strong>Sol :</strong> Parquet en bois foncé</li>
+                <li><strong>Murs :</strong> Pierre beige avec colonnes</li>
+                <li><strong>Éclairage :</strong> Spots dorés pour l'ambiance musée</li>
+                <li><strong>Fenêtres :</strong> Lumière naturelle bleutée</li>
+            </ul>
+        </div>
+    </div>
+
+    <script>
+        let canvas, ctx;
+        let imageGenerated = false;
+
+        function initCanvas() {
+            canvas = document.getElementById('panoramaCanvas');
+            ctx = canvas.getContext('2d');
+        }
+
+        function generatePanorama() {
+            initCanvas();
+            
+            const width = 2048;
+            const height = 1024;
+            
+            // Effacer le canvas
+            ctx.clearRect(0, 0, width, height);
+            
+            // 1. Ciel et environnement général
+            const skyGradient = ctx.createLinearGradient(0, 0, 0, height * 0.3);
+            skyGradient.addColorStop(0, '#87CEEB'); // Bleu ciel
+            skyGradient.addColorStop(0.5, '#B0E0E6'); // Bleu poudre
+            skyGradient.addColorStop(1, '#F5DEB3'); // Beige
+            
+            ctx.fillStyle = skyGradient;
+            ctx.fillRect(0, 0, width, height * 0.3);
+            
+            // 2. Murs du musée
+            const wallGradient = ctx.createLinearGradient(0, height * 0.2, 0, height * 0.7);
+            wallGradient.addColorStop(0, '#D2B48C'); // Beige clair
+            wallGradient.addColorStop(0.5, '#DEB887'); // Beige moyen
+            wallGradient.addColorStop(1, '#CD853F'); // Beige foncé
+            
+            ctx.fillStyle = wallGradient;
+            ctx.fillRect(0, height * 0.2, width, height * 0.5);
+            
+            // 3. Sol du musée (parquet)
+            const floorGradient = ctx.createLinearGradient(0, height * 0.7, 0, height);
+            floorGradient.addColorStop(0, '#8B4513'); // Brun selle
+            floorGradient.addColorStop(0.3, '#A0522D'); // Brun sienna
+            floorGradient.addColorStop(1, '#654321'); // Brun foncé
+            
+            ctx.fillStyle = floorGradient;
+            ctx.fillRect(0, height * 0.7, width, height * 0.3);
+            
+            // 4. Colonnes architecturales
+            ctx.strokeStyle = '#8B4513';
+            ctx.lineWidth = 4;
+            for (let i = 0; i < 8; i++) {
+                const x = (i + 1) * width / 9;
+                ctx.beginPath();
+                ctx.moveTo(x, height * 0.2);
+                ctx.lineTo(x, height * 0.7);
+                ctx.stroke();
+            }
+            
+            // 5. Éclairage du musée (spots dorés)
+            ctx.fillStyle = '#FFD700';
+            ctx.globalAlpha = 0.6;
+            for (let i = 0; i < 6; i++) {
+                const x = (i + 1.5) * width / 7;
+                const y = height * 0.15;
+                const radius = 25;
+                
+                // Effet de halo
+                const haloGradient = ctx.createRadialGradient(x, y, 0, x, y, radius * 2);
+                haloGradient.addColorStop(0, '#FFD700');
+                haloGradient.addColorStop(0.5, '#FFA500');
+                haloGradient.addColorStop(1, 'transparent');
+                
+                ctx.fillStyle = haloGradient;
+                ctx.beginPath();
+                ctx.arc(x, y, radius * 2, 0, Math.PI * 2);
+                ctx.fill();
+                
+                // Spot principal
+                ctx.fillStyle = '#FFD700';
+                ctx.beginPath();
+                ctx.arc(x, y, radius, 0, Math.PI * 2);
+                ctx.fill();
+            }
+            ctx.globalAlpha = 1;
+            
+            // 6. Fenêtres avec lumière naturelle
+            ctx.fillStyle = '#87CEEB';
+            ctx.globalAlpha = 0.7;
+            for (let i = 0; i < 4; i++) {
+                const x = (i + 1) * width / 5 - 40;
+                const y = height * 0.1;
+                const windowWidth = 80;
+                const windowHeight = 100;
+                
+                ctx.fillRect(x, y, windowWidth, windowHeight);
+            }
+            ctx.globalAlpha = 1;
+            
+            // 7. Détails architecturaux
+            ctx.strokeStyle = '#654321';
+            ctx.lineWidth = 2;
+            for (let i = 0; i < 8; i++) {
+                const x = (i + 1) * width / 9;
+                // Lignes horizontales sur les colonnes
+                for (let j = 0; j < 3; j++) {
+                    const y = height * 0.3 + j * 50;
+                    ctx.beginPath();
+                    ctx.moveTo(x - 10, y);
+                    ctx.lineTo(x + 10, y);
+                    ctx.stroke();
+                }
+            }
+            
+            // 8. Texte de bienvenue (subtile)
+            ctx.fillStyle = '#8B4513';
+            ctx.globalAlpha = 0.3;
+            ctx.font = 'bold 48px Arial';
+            ctx.textAlign = 'center';
+            ctx.fillText('Musée des Civilisations Noires', width / 2, height / 2 - 20);
+            
+            ctx.font = '24px Arial';
+            ctx.fillText('Visite Virtuelle 360°', width / 2, height / 2 + 20);
+            ctx.globalAlpha = 1;
+            
+            // 9. Effets de profondeur
+            ctx.fillStyle = 'rgba(0, 0, 0, 0.1)';
+            ctx.fillRect(0, height * 0.6, width, height * 0.4);
+            
+            imageGenerated = true;
+            console.log('✅ Image panoramique générée avec succès !');
+        }
+
+        function downloadImage() {
+            if (!imageGenerated) {
+                alert('Veuillez d\'abord générer l\'image !');
+                return;
+            }
+            
+            const link = document.createElement('a');
+            link.download = 'museum_360_panorama.png';
+            link.href = canvas.toDataURL('image/png');
+            link.click();
+            
+            console.log('✅ Image téléchargée !');
+        }
+
+        // Initialiser au chargement de la page
+        window.onload = function() {
+            initCanvas();
+            console.log('🎨 Générateur d\'image panoramique prêt !');
+        };
+    </script>
+</body>
+</html>

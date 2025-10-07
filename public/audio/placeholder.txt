@@ -1,0 +1,44 @@
+# Fichiers audio de démonstration
+
+Ce dossier contient les fichiers audio des œuvres d'art du musée.
+
+Pour une vraie application, remplacez ces fichiers par de vrais enregistrements audio :
+
+## Fichiers audio des œuvres (oeuvres.json)
+- masque-dan-fr.mp3
+- masque-dan-en.mp3
+- masque-dan-wo.mp3
+- statue-ashanti-fr.mp3
+- statue-ashanti-en.mp3
+- statue-ashanti-wo.mp3
+- tissu-kente-fr.mp3
+- tissu-kente-en.mp3
+- tissu-kente-wo.mp3
+- poterie-nok-fr.mp3
+- poterie-nok-en.mp3
+- poterie-nok-wo.mp3
+- masque-gelede-fr.mp3
+- masque-gelede-en.mp3
+- masque-gelede-wo.mp3
+- sculpture-dogon-fr.mp3
+- sculpture-dogon-en.mp3
+- sculpture-dogon-wo.mp3
+- bijoux-akan-fr.mp3
+- bijoux-akan-en.mp3
+- bijoux-akan-wo.mp3
+- tapis-berbere-fr.mp3
+- tapis-berbere-en.mp3
+- tapis-berbere-wo.mp3
+- vase-egyptien-fr.mp3
+- vase-egyptien-en.mp3
+- vase-egyptien-wo.mp3
+- masque-fang-fr.mp3
+- masque-fang-en.mp3
+- masque-fang-wo.mp3
+
+## Recommandations
+- Format : MP3 ou AAC
+- Qualité : 128kbps minimum
+- Durée : 30 secondes à 2 minutes par œuvre
+- Langues : Français, Anglais, Wolof
+- Contenu : Description de l'œuvre, contexte historique, signification culturelle

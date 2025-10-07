@@ -1,0 +1,12 @@
+
+# Image panoramique 360° pour le Musée des Civilisations Noires
+# Cette image représente l'intérieur d'une salle de musée
+# Format: Équirectangulaire 360°
+# Dimensions: 2048x1024 pixels
+# Usage: Texture pour la visite virtuelle 3D
+
+# Pour remplacer par une vraie photo 360°:
+# 1. Prendre une photo panoramique avec un appareil 360°
+# 2. Utiliser un logiciel de stitching (PTGui, Autopano, etc.)
+# 3. Exporter en format équirectangulaire
+# 4. Remplacer ce fichier par l'image finale

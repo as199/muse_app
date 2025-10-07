@@ -1,0 +1,125 @@
+[
+  {
+    "id": "1",
+    "titre": {
+      "fr": "PANAFRICANISME ET PALESTINE",
+      "en": "PANAFRICANISM AND PALESTINE",
+      "wo": "PANAFRICANISME AK PALESTINE"
+    },
+    "description": {
+      "fr": "Conférence avec Momodou Taal, étudiant en doctorat et activiste gambien-britannique, déporté des États-Unis pour avoir protesté contre le génocide en Palestine. En conversation avec Tabara Korka Ndiaye.",
+      "en": "Talk with Momodou Taal, Gambian-British PhD student and activist, deported from the USA for protesting the genocide in Palestine. In conversation with Tabara Korka Ndiaye.",
+      "wo": "Waxaan ak Momodou Taal, jàngalekat PhD ak jëfandikukat gambien-britannique, ñu dàq ci USA ngir ñu jëf ci génocide ci Palestine. Ci waxaan ak Tabara Korka Ndiaye."
+    },
+    "date": "2025-06-22",
+    "heure": "15:00",
+    "lieu": "MUSÉE DES CIVILISATIONS NOIRES",
+    "langue": {
+      "fr": "Événement en anglais, avec interprétation en français",
+      "en": "Event in English, with French interpretation",
+      "wo": "Jëf ci angale, ak jëfandikug ci faranse"
+    },
+    "image": "/images/evenements/panafricanisme-palestine.jpg",
+    "couleur": "bg-gradient-to-br from-red-600 to-green-600",
+    "broadcast": {
+      "fr": "DIFFUSION EN DIRECT @mcndakar",
+      "en": "LIVE BROADCAST @mcndakar",
+      "wo": "JËF CI YOON BU DËGG @mcndakar"
+    }
+  },
+  {
+    "id": "2",
+    "titre": {
+      "fr": "LA DÉMOCRATIE AU FÉMININ",
+      "en": "DEMOCRACY IN THE FEMININE",
+      "wo": "DEMOKARAASI CI JIGEEN"
+    },
+    "description": {
+      "fr": "Symposium international en hommage à la professeure Fatou Sow Sarr. Un événement majeur pour célébrer les contributions des femmes à la démocratie africaine.",
+      "en": "International symposium in homage to Professor Fatou Sow Sarr. A major event to celebrate women's contributions to African democracy.",
+      "wo": "Symposium international ci hommage ci Professeure Fatou Sow Sarr. Jëf bu mag ngir yëngu jëfandikug jigeen yi ci demokaraasi Afrig."
+    },
+    "date": "2025-05-15",
+    "date_fin": "2025-05-17",
+    "lieu": "MUSÉE DES CIVILISATIONS NOIRES DAKAR, SÉNÉGAL",
+    "image": "/images/evenements/democratie-feminin.jpg",
+    "couleur": "bg-gradient-to-br from-pink-500 to-purple-600",
+    "partenaires": ["AUF", "GLOBAL AFRICA", "SciencesPo", "URD", "polaris"]
+  },
+  {
+    "id": "3",
+    "titre": {
+      "fr": "L'ANTHROPOLOGIE ET L'EXPÉRIENCE NOIRE",
+      "en": "ANTHROPOLOGY AND THE BLACK EXPERIENCE",
+      "wo": "ANTROPOLOGIE AK JËFANDIKUG NOIR"
+    },
+    "description": {
+      "fr": "Colloque international sur l'anthropologie et l'expérience noire. Une exploration approfondie des contributions anthropologiques à la compréhension des cultures africaines.",
+      "en": "International colloquium on anthropology and the black experience. An in-depth exploration of anthropological contributions to understanding African cultures.",
+      "wo": "Colloque international ci antropologie ak jëfandikug noir. Seet bu dëgg ci jëfandikug antropologie yi ci xamal dundu Afrig."
+    },
+    "date": "2025-05-14",
+    "date_fin": "2025-05-17",
+    "lieu": "MUSÉE DES CIVILISATIONS NOIRES DAKAR, SÉNÉGAL",
+    "image": "/images/evenements/anthropologie-noire.jpg",
+    "couleur": "bg-gradient-to-br from-orange-500 to-yellow-600",
+    "contact": "GLOBALBLACKANTHRO@GMAIL.COM - 33 889 11 80"
+  },
+  {
+    "id": "4",
+    "titre": {
+      "fr": "ART CONTEMPORAIN AFRICAIN",
+      "en": "CONTEMPORARY AFRICAN ART",
+      "wo": "XARITU AFRIK BU TANGG"
+    },
+    "description": {
+      "fr": "Exposition collective mettant en avant les artistes contemporains africains émergents. Une exploration des nouvelles tendances artistiques du continent.",
+      "en": "Collective exhibition showcasing emerging contemporary African artists. An exploration of new artistic trends from the continent.",
+      "wo": "Wone bu wër ngir yëngu xaritu Afrig yi ñu dëkk. Seet bu dëgg ci yoonu xaritu bu bees ci kontinent bi."
+    },
+    "date": "2025-07-10",
+    "date_fin": "2025-09-15",
+    "lieu": "MUSÉE DES CIVILISATIONS NOIRES DAKAR, SÉNÉGAL",
+    "image": "/images/evenements/art-contemporain.jpg",
+    "couleur": "bg-gradient-to-br from-blue-500 to-indigo-600",
+    "commissaire": "Dr. Aminata Traoré"
+  },
+  {
+    "id": "5",
+    "titre": {
+      "fr": "PATRIMOINE MUSICAL AFRICAIN",
+      "en": "AFRICAN MUSICAL HERITAGE",
+      "wo": "KÓOLU AFRIK"
+    },
+    "description": {
+      "fr": "Festival de musique traditionnelle et moderne africaine. Concerts, ateliers et conférences sur l'évolution musicale du continent.",
+      "en": "Festival of traditional and modern African music. Concerts, workshops and conferences on the continent's musical evolution.",
+      "wo": "Festival ci kóolu Afrig bu cosaan ak bu tangg. Concerts, ateliers ak waxaan ci yoonu kóolu ci kontinent bi."
+    },
+    "date": "2025-08-20",
+    "date_fin": "2025-08-25",
+    "lieu": "MUSÉE DES CIVILISATIONS NOIRES DAKAR, SÉNÉGAL",
+    "image": "/images/evenements/patrimoine-musical.jpg",
+    "couleur": "bg-gradient-to-br from-green-500 to-teal-600",
+    "artistes": ["Youssou N'Dour", "Salif Keita", "Angélique Kidjo", "Oumou Sangaré"]
+  },
+  {
+    "id": "6",
+    "titre": {
+      "fr": "TECHNOLOGIE ET INNOVATION AFRICAINE",
+      "en": "AFRICAN TECHNOLOGY AND INNOVATION",
+      "wo": "TECHNOLOGIE AK JËFANDIKUG AFRIK"
+    },
+    "description": {
+      "fr": "Sommet sur l'innovation technologique africaine. Présentation des startups, solutions numériques et projets technologiques du continent.",
+      "en": "Summit on African technological innovation. Presentation of startups, digital solutions and technological projects from the continent.",
+      "wo": "Sommet ci jëfandikug teknoloji Afrig. Wone ci startups, xellu dijital ak projët teknoloji ci kontinent bi."
+    },
+    "date": "2025-09-05",
+    "date_fin": "2025-09-07",
+    "lieu": "MUSÉE DES CIVILISATIONS NOIRES DAKAR, SÉNÉGAL",
+    "image": "/images/evenements/tech-innovation.jpg",
+    "couleur": "bg-gradient-to-br from-purple-500 to-pink-600",
+    "partenaires": ["Orange", "Microsoft", "Google", "Startup Senegal"]
+  }
+]

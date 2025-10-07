@@ -1,0 +1,332 @@
+[
+  {
+    "id": "1",
+    "short_code": "MASK001",
+    "titres": {
+      "fr": "Masque Dan",
+      "en": "Dan Mask",
+      "wo": "Maska Dan"
+    },
+    "descriptions": {
+      "fr": "Ce masque Dan du Liberia représente l'esprit de la forêt. Sculpté dans du bois dur, il est utilisé lors des cérémonies de danse pour invoquer la protection des ancêtres.",
+      "en": "This Dan mask from Liberia represents the spirit of the forest. Carved from hard wood, it is used during dance ceremonies to invoke the protection of ancestors.",
+      "wo": "Maska Dan bii ci Liberia di wone xel bu kër gi. Ci kër bu mag, dañu koy jëf ci ay tànn ci xew-xew yi ngir ñaan jàmm ci ay jëkk-jëkk."
+    },
+    "image": "/images/masque-dan.jpg",
+    "audio": {
+      "fr": "/audio/masque-dan-fr.mp3",
+      "en": "/audio/masque-dan-en.mp3",
+      "wo": "/audio/masque-dan-wo.mp3"
+    },
+    "transcript": {
+      "fr": "Ce masque Dan du Liberia représente l'esprit de la forêt...",
+      "en": "This Dan mask from Liberia represents the spirit of the forest...",
+      "wo": "Maska Dan bii ci Liberia di wone xel bu kër gi..."
+    },
+    "metadata": {
+      "culture": "Dan",
+      "periode": "19e siècle",
+      "materiau": "Bois dur",
+      "dimensions": "25 x 18 x 12 cm",
+      "provenance": "Liberia, Afrique de l'Ouest"
+    },
+    "related_works": ["2", "3", "4"]
+  },
+  {
+    "id": "2",
+    "short_code": "STAT002",
+    "titres": {
+      "fr": "Statue Ashanti",
+      "en": "Ashanti Statue",
+      "wo": "Statue Ashanti"
+    },
+    "descriptions": {
+      "fr": "Statue royale Ashanti en bronze représentant un chef traditionnel. Cette œuvre symbolise le pouvoir et la sagesse des rois du Ghana.",
+      "en": "Royal Ashanti bronze statue representing a traditional chief. This work symbolizes the power and wisdom of Ghana's kings.",
+      "wo": "Statue bu ngor ci Ashanti ci bronz di wone boroom kër bu cosaan. Jëf bii di wone doole ak xam-xam ci ngor yi ci Ghana."
+    },
+    "image": "/images/statue-ashanti.jpg",
+    "audio": {
+      "fr": "/audio/statue-ashanti-fr.mp3",
+      "en": "/audio/statue-ashanti-en.mp3",
+      "wo": "/audio/statue-ashanti-wo.mp3"
+    },
+    "transcript": {
+      "fr": "Statue royale Ashanti en bronze représentant un chef traditionnel...",
+      "en": "Royal Ashanti bronze statue representing a traditional chief...",
+      "wo": "Statue bu ngor ci Ashanti ci bronz di wone boroom kër bu cosaan..."
+    },
+    "metadata": {
+      "culture": "Ashanti",
+      "periode": "18e siècle",
+      "materiau": "Bronze",
+      "dimensions": "45 x 20 x 15 cm",
+      "provenance": "Ghana, Afrique de l'Ouest"
+    },
+    "related_works": ["1", "5", "6"]
+  },
+  {
+    "id": "3",
+    "short_code": "TEXT003",
+    "titres": {
+      "fr": "Tissu Kente",
+      "en": "Kente Cloth",
+      "wo": "Tissu Kente"
+    },
+    "descriptions": {
+      "fr": "Tissu Kente traditionnel aux motifs géométriques complexes. Chaque motif a une signification particulière dans la culture Akan.",
+      "en": "Traditional Kente cloth with complex geometric patterns. Each pattern has a particular meaning in Akan culture.",
+      "wo": "Tissu Kente bu cosaan ci ay melo yu jëm ci géométrie. Képp melo am na ko ci xalaat ci dundu Akan."
+    },
+    "image": "/images/tissu-kente.jpg",
+    "audio": {
+      "fr": "/audio/tissu-kente-fr.mp3",
+      "en": "/audio/tissu-kente-en.mp3",
+      "wo": "/audio/tissu-kente-wo.mp3"
+    },
+    "transcript": {
+      "fr": "Tissu Kente traditionnel aux motifs géométriques complexes...",
+      "en": "Traditional Kente cloth with complex geometric patterns...",
+      "wo": "Tissu Kente bu cosaan ci ay melo yu jëm ci géométrie..."
+    },
+    "metadata": {
+      "culture": "Akan",
+      "periode": "20e siècle",
+      "materiau": "Soie et coton",
+      "dimensions": "200 x 150 cm",
+      "provenance": "Ghana, Afrique de l'Ouest"
+    },
+    "related_works": ["2", "7", "8"]
+  },
+  {
+    "id": "4",
+    "short_code": "POT004",
+    "titres": {
+      "fr": "Poterie Nok",
+      "en": "Nok Pottery",
+      "wo": "Poterie Nok"
+    },
+    "descriptions": {
+      "fr": "Poterie Nok ancienne avec des motifs incisés représentant des scènes de la vie quotidienne. Cette céramique témoigne de l'ancienneté de la civilisation africaine.",
+      "en": "Ancient Nok pottery with incised patterns representing scenes from daily life. This ceramic testifies to the antiquity of African civilization.",
+      "wo": "Poterie Nok bu yàgg ci ay melo yu ñu def di wone ay xew ci dundu bu këllëre. Céramique bii di seede ci yàggu dundu Afrig."
+    },
+    "image": "/images/poterie-nok.jpg",
+    "audio": {
+      "fr": "/audio/poterie-nok-fr.mp3",
+      "en": "/audio/poterie-nok-en.mp3",
+      "wo": "/audio/poterie-nok-wo.mp3"
+    },
+    "transcript": {
+      "fr": "Poterie Nok ancienne avec des motifs incisés représentant des scènes de la vie quotidienne...",
+      "en": "Ancient Nok pottery with incised patterns representing scenes from daily life...",
+      "wo": "Poterie Nok bu yàgg ci ay melo yu ñu def di wone ay xew ci dundu bu këllëre..."
+    },
+    "metadata": {
+      "culture": "Nok",
+      "periode": "500 av. J.-C. - 200 ap. J.-C.",
+      "materiau": "Terre cuite",
+      "dimensions": "30 x 25 x 20 cm",
+      "provenance": "Nigeria, Afrique de l'Ouest"
+    },
+    "related_works": ["1", "9", "10"]
+  },
+  {
+    "id": "5",
+    "short_code": "MASK005",
+    "titres": {
+      "fr": "Masque Gelede",
+      "en": "Gelede Mask",
+      "wo": "Maska Gelede"
+    },
+    "descriptions": {
+      "fr": "Masque Gelede du Bénin utilisé dans les cérémonies de danse pour honorer les femmes et les mères. Il symbolise la fertilité et la protection.",
+      "en": "Gelede mask from Benin used in dance ceremonies to honor women and mothers. It symbolizes fertility and protection.",
+      "wo": "Maska Gelede ci Benin ñu koy jëf ci ay tànn ci xew-xew ngir yëngal jigéen ak ndey. Di wone njariñ ak jàmm."
+    },
+    "image": "/images/masque-gelede.jpg",
+    "audio": {
+      "fr": "/audio/masque-gelede-fr.mp3",
+      "en": "/audio/masque-gelede-en.mp3",
+      "wo": "/audio/masque-gelede-wo.mp3"
+    },
+    "transcript": {
+      "fr": "Masque Gelede du Bénin utilisé dans les cérémonies de danse pour honorer les femmes...",
+      "en": "Gelede mask from Benin used in dance ceremonies to honor women...",
+      "wo": "Maska Gelede ci Benin ñu koy jëf ci ay tànn ci xew-xew ngir yëngal jigéen..."
+    },
+    "metadata": {
+      "culture": "Yoruba",
+      "periode": "19e siècle",
+      "materiau": "Bois et pigments",
+      "dimensions": "35 x 25 x 15 cm",
+      "provenance": "Bénin, Afrique de l'Ouest"
+    },
+    "related_works": ["2", "6", "7"]
+  },
+  {
+    "id": "6",
+    "short_code": "SCUL006",
+    "titres": {
+      "fr": "Sculpture Dogon",
+      "en": "Dogon Sculpture",
+      "wo": "Sculpture Dogon"
+    },
+    "descriptions": {
+      "fr": "Sculpture Dogon en bois représentant une figure ancestrale. L'art Dogon est célèbre pour sa complexité symbolique et sa beauté abstraite.",
+      "en": "Dogon wood sculpture representing an ancestral figure. Dogon art is famous for its symbolic complexity and abstract beauty.",
+      "wo": "Sculpture Dogon ci kër di wone melo bu jëkk-jëkk. Jëf Dogon di gëna xam ci melo yu jëm ak rafetu bu jëm."
+    },
+    "image": "/images/sculpture-dogon.jpg",
+    "audio": {
+      "fr": "/audio/sculpture-dogon-fr.mp3",
+      "en": "/audio/sculpture-dogon-en.mp3",
+      "wo": "/audio/sculpture-dogon-wo.mp3"
+    },
+    "transcript": {
+      "fr": "Sculpture Dogon en bois représentant une figure ancestrale...",
+      "en": "Dogon wood sculpture representing an ancestral figure...",
+      "wo": "Sculpture Dogon ci kër di wone melo bu jëkk-jëkk..."
+    },
+    "metadata": {
+      "culture": "Dogon",
+      "periode": "20e siècle",
+      "materiau": "Bois de fer",
+      "dimensions": "60 x 25 x 20 cm",
+      "provenance": "Mali, Afrique de l'Ouest"
+    },
+    "related_works": ["2", "5", "8"]
+  },
+  {
+    "id": "7",
+    "short_code": "JEW007",
+    "titres": {
+      "fr": "Bijoux Akan",
+      "en": "Akan Jewelry",
+      "wo": "Bijoux Akan"
+    },
+    "descriptions": {
+      "fr": "Parure de bijoux Akan en or massif. Ces bijoux étaient portés par les rois et reines pour symboliser leur statut et leur richesse.",
+      "en": "Akan jewelry set in solid gold. These jewels were worn by kings and queens to symbolize their status and wealth.",
+      "wo": "Parure bijoux Akan ci wuuru bu mag. Bijoux yii ñu koy def ci ngor ak ndey ngir wone seen bopp ak seen alal."
+    },
+    "image": "/images/bijoux-akan.jpg",
+    "audio": {
+      "fr": "/audio/bijoux-akan-fr.mp3",
+      "en": "/audio/bijoux-akan-en.mp3",
+      "wo": "/audio/bijoux-akan-wo.mp3"
+    },
+    "transcript": {
+      "fr": "Parure de bijoux Akan en or massif. Ces bijoux étaient portés par les rois...",
+      "en": "Akan jewelry set in solid gold. These jewels were worn by kings...",
+      "wo": "Parure bijoux Akan ci wuuru bu mag. Bijoux yii ñu koy def ci ngor..."
+    },
+    "metadata": {
+      "culture": "Akan",
+      "periode": "17e siècle",
+      "materiau": "Or massif",
+      "dimensions": "Variable",
+      "provenance": "Ghana, Afrique de l'Ouest"
+    },
+    "related_works": ["3", "5", "9"]
+  },
+  {
+    "id": "8",
+    "short_code": "TEXT008",
+    "titres": {
+      "fr": "Tapis Berbère",
+      "en": "Berber Carpet",
+      "wo": "Tapis Berbère"
+    },
+    "descriptions": {
+      "fr": "Tapis berbère traditionnel aux motifs géométriques complexes. Chaque motif raconte une histoire et transmet un savoir ancestral.",
+      "en": "Traditional Berber carpet with complex geometric patterns. Each pattern tells a story and transmits ancestral knowledge.",
+      "wo": "Tapis Berbère bu cosaan ci ay melo yu jëm ci géométrie. Képp melo di wax ay xamal ak di yóbbu xam-xam bu jëkk-jëkk."
+    },
+    "image": "/images/tapis-berbere.jpg",
+    "audio": {
+      "fr": "/audio/tapis-berbere-fr.mp3",
+      "en": "/audio/tapis-berbere-en.mp3",
+      "wo": "/audio/tapis-berbere-wo.mp3"
+    },
+    "transcript": {
+      "fr": "Tapis berbère traditionnel aux motifs géométriques complexes...",
+      "en": "Traditional Berber carpet with complex geometric patterns...",
+      "wo": "Tapis Berbère bu cosaan ci ay melo yu jëm ci géométrie..."
+    },
+    "metadata": {
+      "culture": "Berbère",
+      "periode": "19e siècle",
+      "materiau": "Laine et coton",
+      "dimensions": "300 x 200 cm",
+      "provenance": "Maroc, Afrique du Nord"
+    },
+    "related_works": ["3", "6", "10"]
+  },
+  {
+    "id": "9",
+    "short_code": "POT009",
+    "titres": {
+      "fr": "Vase Égyptien",
+      "en": "Egyptian Vase",
+      "wo": "Vase Égyptien"
+    },
+    "descriptions": {
+      "fr": "Vase égyptien antique en faïence bleue avec des hiéroglyphes. Cette pièce témoigne de la maîtrise technique des artisans égyptiens.",
+      "en": "Ancient Egyptian vase in blue faience with hieroglyphs. This piece testifies to the technical mastery of Egyptian craftsmen.",
+      "wo": "Vase Égyptien bu yàgg ci faïence bu baxaw ci ay hiéroglyphes. Pièce bii di seede ci xam-xam bu jëm ci jëfandikukat yi ci Égypte."
+    },
+    "image": "/images/vase-egyptien.jpg",
+    "audio": {
+      "fr": "/audio/vase-egyptien-fr.mp3",
+      "en": "/audio/vase-egyptien-en.mp3",
+      "wo": "/audio/vase-egyptien-wo.mp3"
+    },
+    "transcript": {
+      "fr": "Vase égyptien antique en faïence bleue avec des hiéroglyphes...",
+      "en": "Ancient Egyptian vase in blue faience with hieroglyphs...",
+      "wo": "Vase Égyptien bu yàgg ci faïence bu baxaw ci ay hiéroglyphes..."
+    },
+    "metadata": {
+      "culture": "Égyptienne",
+      "periode": "Nouvel Empire (1550-1070 av. J.-C.)",
+      "materiau": "Faïence",
+      "dimensions": "25 x 15 x 15 cm",
+      "provenance": "Égypte, Afrique du Nord"
+    },
+    "related_works": ["4", "7", "10"]
+  },
+  {
+    "id": "10",
+    "short_code": "MASK010",
+    "titres": {
+      "fr": "Masque Fang",
+      "en": "Fang Mask",
+      "wo": "Maska Fang"
+    },
+    "descriptions": {
+      "fr": "Masque Fang du Gabon utilisé dans les rituels de protection. Il représente les esprits des ancêtres et sert de gardien de la communauté.",
+      "en": "Fang mask from Gabon used in protection rituals. It represents the spirits of ancestors and serves as a guardian of the community.",
+      "wo": "Maska Fang ci Gabon ñu koy jëf ci ay tànn ci jàmm. Di wone ay xel ci jëkk-jëkk ak di gore ci dëkk bi."
+    },
+    "image": "/images/masque-fang.jpg",
+    "audio": {
+      "fr": "/audio/masque-fang-fr.mp3",
+      "en": "/audio/masque-fang-en.mp3",
+      "wo": "/audio/masque-fang-wo.mp3"
+    },
+    "transcript": {
+      "fr": "Masque Fang du Gabon utilisé dans les rituels de protection...",
+      "en": "Fang mask from Gabon used in protection rituals...",
+      "wo": "Maska Fang ci Gabon ñu koy jëf ci ay tànn ci jàmm..."
+    },
+    "metadata": {
+      "culture": "Fang",
+      "periode": "19e siècle",
+      "materiau": "Bois et métal",
+      "dimensions": "40 x 30 x 20 cm",
+      "provenance": "Gabon, Afrique centrale"
+    },
+    "related_works": ["4", "8", "9"]
+  }
+]
